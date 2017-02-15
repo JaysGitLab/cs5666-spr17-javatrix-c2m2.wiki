@@ -22,3 +22,12 @@ The week 1 iteration required the initial planning - set up the team repo, the p
 * Incremental design: I certainly see the benefit to this XP practice. Only planning the pieces we needed to get started, then planning a bit as we move through the project, seems to save a lot of time from being wasted on planning things that will end up changing, and allows us to be flexible and plan more appropriately as we move through the project and gain experience with it and are able to get feedback from each other.
 
 I think the first week has been very successful - both for our team working together, what we've accomplished, and for me personally - learning lots of new ways to improve my programming process.
+
+**Kara's thoughts on 1st Iteration**
+* Overall, I think the first iteration was success for us as a group.
+* Test-first programming has been interesting to me.  Sometimes I find it difficult to visualize the code enough to write the test first.  I have noticed my own tendency to revert back to code first, test second, but I am enjoying this different perspective and will be mindful of continuing to implement this practice.
+* Pull requests and peer review have really helped me get back in to shape with programming, so to speak.  It's safe to say I had gotten a bit rusty, and knowing my code will be peer reviewed has pushed me to look at my code with a more detail oriented eye.
+* I am looking forward to our sit together session on Thursday, as I definitely think a distributed team adds time to the project.  Confusion over feedback on PRs can add time, or simple questions that would take less than five minutes in person take longer to get feed back on.  But, that is the nature of the game, not a fault of our team.
+* I appreciate my team members' prompt and kind responses to me questions and comments.
+* I've noticed myself being somewhat hesitant to commit to taking down a "medium" story, as I tend to pick off stories I know I can knock out in one sitting or when I only have a limited amount of time.  This is bound to change as we move into our more complex methods.
+* It has most certainly been a journey of self improvement, and I look forward to more!
